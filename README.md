@@ -2,13 +2,18 @@
 
 > **Automated brand compliance checks, terminology enforcement, verified claim checks, and human-in-the-loop review workflows for the enterprise.**
 
-[![CI Pipeline](https://github.com/NEHABAGAL07/inkloom_ai/actions/workflows/tests.yml/badge.svg)](https://github.com/NEHABAGAL07/inkloom_ai/actions/workflows/tests.yml)
+[![CI Pipeline](https://github.com/saiedeshmukh/inkbloom-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/saiedeshmukh/inkbloom-ai/actions/workflows/tests.yml)
 [![License](https://img.shields.io/badge/License-Proprietary-indigo.svg)](#)
 [![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://www.python.org/)
-[![Next.js](https://img.shields.io/badge/Next.js-14+-black.svg)](https://nextjs.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-16-black.svg)](https://nextjs.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-teal.svg)](https://fastapi.tiangolo.com/)
 
 ---
+
+## Live
+
+- **Frontend (live, verified 2026-12-29):** https://inkloom-ai.vercel.app
+- **Backend:** FastAPI on Render via `render.yaml` (service `inkloom-backend`); the previously referenced `inkloom-ai.onrender.com` returns 404 — redeploy the Render blueprint and set `NEXT_PUBLIC_API_URL` on Vercel to the new backend URL + `/api/v1`. Frontend falls back to demo data for most screens while the backend is down.
 
 ## 1. Product Overview
 
@@ -26,7 +31,7 @@ In high-growth and decentralized enterprises, marketing, sales, and product team
 
 ## 2. Technology Stack
 
-- **Frontend**: Next.js 14 (App Router), React 18, TypeScript, Tailwind CSS, Lucide Icons.
+- **Frontend**: Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS, Lucide Icons.
 - **Backend API**: FastAPI, Pydantic V2, SQLAlchemy 2.0, Alembic, Uvicorn.
 - **Database**: PostgreSQL (production / Docker) with SQLite fallback for zero-config local development.
 - **AI Audit Engine**: Deterministic rules engine (offline baseline) with optional adapter for cloud LLMs (OpenAI, Anthropic, Gemini).

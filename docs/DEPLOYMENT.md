@@ -14,7 +14,7 @@ Inkloom AI includes a production multi-container setup with:
 ### On Linux / macOS / Cloud VPS:
 ```bash
 # Clone the repository
-git clone https://github.com/NEHABAGAL07/inkloom_ai.git
+git clone https://github.com/saiedeshmukh/inkbloom-ai.git
 cd inkloom_ai
 
 # Run one-click deployment script
@@ -99,7 +99,7 @@ sudo usermod -aG docker $USER
 
 ### Step 3: Clone & Launch Inkloom AI
 ```bash
-git clone https://github.com/NEHABAGAL07/inkloom_ai.git /opt/inkloom_ai
+git clone https://github.com/saiedeshmukh/inkbloom-ai.git /opt/inkloom_ai
 cd /opt/inkloom_ai
 
 # Start containers in background
